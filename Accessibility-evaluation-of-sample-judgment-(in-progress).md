@@ -1,6 +1,6 @@
 ## Summary
 
-In support of the sprint task to [review judgment HTM and formatting](https://trello.com/c/BAcpOfm8) This report describes the conformance of a sample judgment with [W3C’s Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/). The review process is described in Section 5 below and is based on evaluation described in [Accessibility Evaluation Resources](https://www.w3.org/WAI/eval/).
+This report has been prepared in support of the sprint task to [review judgment HTM and formatting](https://trello.com/c/BAcpOfm8). It describes the conformance of a sample judgment with [W3C’s Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/). The review process is described in Section 5 below and is based on evaluation described in [Accessibility Evaluation Resources](https://www.w3.org/WAI/eval/).
 
 Based on this evaluation, the page does not meet WCAG 2.1, Conformance Level AA. Detailed review results are available in Section 6 below. Resources for follow-up study are listed in Section 7 below. Feedback on this evaluation is welcome.
 
