@@ -71,3 +71,11 @@ W3C [describe the intent of 1.3.1 as](https://www.w3.org/WAI/WCAG21/Understandin
 * using changes in text presentation (including bold, underline and italic) to convey information without using the appropriate markup or text (https://www.w3.org/WAI/WCAG21/Techniques/failures/F2)
 * using structural markup (such as paragraphs styled to look like headings, lists and quotes) in a way that does not represent relationships in the content (https://www.w3.org/WAI/WCAG21/Techniques/failures/F43)
 * not correctly marking up table headers by including headers in table data cells (https://www.w3.org/WAI/WCAG21/Techniques/failures/F91).
+
+#### 1.3.2 Meaningful sequence
+ 
+W3C [describe the intent of 1.3.1 as](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-sequence.html):
+
+> The intent of this Success Criterion is to enable a user agent to provide an alternative presentation of content while preserving the reading order needed to understand the meaning. It is important that it be possible to programmatically determine at least one sequence of the content that makes sense. Content that does not meet this Success Criterion may confuse or disorient users when assistive technology reads the content in the wrong order, or when alternate style sheets or other formatting changes are applied.
+
+**This success criterion was failed because a HTML table is used for layout in the judgment header but the content does not make sense when linearised (https://www.w3.org/WAI/WCAG21/Techniques/failures/F49)**
