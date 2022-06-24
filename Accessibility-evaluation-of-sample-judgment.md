@@ -14,3 +14,30 @@ A single sample judgment was included in this review: [Advanced Bionics AG &; An
 
 This is a basic evaluation against the 50 WCAG 2.1 AA Success Criteria using a single web browser (Safari 14.0.3) and VoiceOver. A fuller evaluation against the web browsers and assistive technologies specified in the service manual is necessary.
 
+## Reviewer
+
+The review was conducted by Gwyn Jones, Lead Frontend Developer, using the [WCAG-EM report tool](https://www.w3.org/WAI/eval/report-tool/) and based on the Web Content Accessibility Guidelines Evaluation Methodology.
+
+## Results and recommended actions
+
+The page was reviewed against all 50 WCAG 2.1 A and AA Success Criteria:
+
+* 19 Passed
+* 7 Failed
+* 0 Cannot tell
+* 24 Not present
+* 0 Not checked
+
+### All results
+
+#### 1.1.1 Non-Text Content - Failed
+
+The intent of this Success Criterion is to make information conveyed by non-text content accessible through the use of a text alternative. Text alternatives are a primary way for making information accessible because they can be rendered through any sensory modality (for example, visual, auditory or tactile) to match the needs of the user. Providing text alternatives allows the information to be rendered in a variety of ways by a variety of user agents. For example, a person who cannot see a picture can have the text alternative read aloud using synthesized speech.
+
+Of the 39 images included in the page, 38 do not have a text alternative. 
+
+Those images that do not have a text alternative are informative (rather than decorative) and there are many instances where the image is required to understand related text. For example:
+
+> "The diagram below shows these cylinder magnets in the housing and the different axis of rotation." 
+
+> "All such magnets are fitted into their respective headpiece in the same orientation illustrated in the [below] diagrams, and the magnetic dipole of the external magnet is orientated diametrically."
