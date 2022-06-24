@@ -30,11 +30,11 @@ The page was reviewed against all 50 WCAG 2.1 A and AA Success Criteria:
 
 ### All results
 
-#### 1.1.1 Non-Text Content - Failed
+#### 1.1.1 Non-Text Content 
 
 The intent of this Success Criterion is to make information conveyed by non-text content accessible through the use of a text alternative. Text alternatives are a primary way for making information accessible because they can be rendered through any sensory modality (for example, visual, auditory or tactile) to match the needs of the user. Providing text alternatives allows the information to be rendered in a variety of ways by a variety of user agents. For example, a person who cannot see a picture can have the text alternative read aloud using synthesized speech.
 
-Of the 39 images included in the page, 38 do not have a text alternative. 
+**This Success Criterion was failed because 38 of the images included in the page do not have a text alternative.**
 
 Those images that do not have a text alternative are informative (rather than decorative) and there are many instances where the image is required to understand related text. For example:
 
@@ -57,3 +57,4 @@ Not present
 #### 1.2.5: Audio Description (Prerecorded)	
 Not present
 
+#### 1.3.1: Info and Relationships 
