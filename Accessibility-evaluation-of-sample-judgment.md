@@ -66,5 +66,5 @@ Sighted users perceive structure and relationships through various visual cues â
 **This Success Criterion was failed for multiple reasons**. These include: 
 
 * using changes in text presentation (including bold, underline and italic) to convey information without using the appropriate markup or text (https://www.w3.org/WAI/WCAG21/Techniques/failures/F2)
-* using structural markup (such as paragraphs styled to look like headings) in a way that does not represent relationships in the content (https://www.w3.org/WAI/WCAG21/Techniques/failures/F43)
+* using structural markup (such as paragraphs styled to look like headings, lists and quotes) in a way that does not represent relationships in the content (https://www.w3.org/WAI/WCAG21/Techniques/failures/F43)
 * not correctly marking up table headers by including headers in table data cells (https://www.w3.org/WAI/WCAG21/Techniques/failures/F91).
