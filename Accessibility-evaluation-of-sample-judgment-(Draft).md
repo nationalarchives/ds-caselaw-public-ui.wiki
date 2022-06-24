@@ -79,3 +79,112 @@ W3C [describe the intent of 1.3.1 as](https://www.w3.org/TR/UNDERSTANDING-WCAG20
 > The intent of this Success Criterion is to enable a user agent to provide an alternative presentation of content while preserving the reading order needed to understand the meaning. It is important that it be possible to programmatically determine at least one sequence of the content that makes sense. Content that does not meet this Success Criterion may confuse or disorient users when assistive technology reads the content in the wrong order, or when alternate style sheets or other formatting changes are applied.
 
 **This success criterion was failed because a HTML table is used for layout in the judgment header but the content does not make sense when linearised (https://www.w3.org/WAI/WCAG21/Techniques/failures/F49)**
+
+#### 1.3.3 Sensory Characteristics
+Passed
+
+#### 1.3.4 Orientation
+Passed
+
+#### 1.3.5 Identify Input Purpose
+Not present
+
+#### 1.4.1 Use of colour
+
+W3C [describe the intent of 1.4.1 as](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html):
+
+> The intent of this Success Criterion is to ensure that all sighted users can access information that is conveyed by color differences, that is, by the use of color where each color has a meaning assigned to it. If the information is conveyed through color differences in an image (or other non-text format), the color may not be seen by users with color deficiencies. In this case, providing the information conveyed with color through another visual means ensures users who cannot see color can still perceive the information.
+
+**This Success Criterion was failed because multiple diagrams use colour as the only visual means of conveying information.**
+
+#### 1.4.2 Audio Control
+Not present
+
+#### 1.4.3 Contrast (Minimum)
+Passed
+
+#### 1.4.4 Resize text
+Passed
+
+#### 1.4.5 Images of text
+W3C [describe the intent of 1.4.5](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text) as:
+
+> The intent of this Success Criterion is to encourage authors, who are using technologies which are capable of achieving their desired default visual presentation, to enable people who require a particular visual presentation of text to be able to adjust the text presentation as needed. This includes people who require the text in a particular font size, foreground and background color, font family, line spacing or alignment.
+
+**This Success Criterion was failed because there are multiple examples where text has been embedded in images**
+
+#### 1.4.10 Reflow
+W3C [describe the intent of 1.4.10](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html) as
+
+> The intent of this Success Criterion is to support people with low vision who need to enlarge text and read it in a single column. When the browser zoom is used to scale content to 400%, it reflows - i.e., it is presented in one column so that scrolling in more than one direction is not necessary. For people with low vision, enlarged text with reflow enables reading. It is critical. Enlargement enables perception of characters. Reflow enables tracking. Tracking is following along lines of text, including getting from the end of one line to the beginning of the next line.
+
+#### 1.4.11 Non-text contrast
+
+W3C [describe the intent of 1.4.11](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html) as: 
+
+> The intent of this Success Criterion is to ensure that active user interface components (i.e., controls) and meaningful graphics are distinguishable by people with moderately low vision.
+
+**This Success Criterion was failed because multiple diagrams within the judgment do not achieve a 3:1 contrast ratio**
+
+#### 1.4.12 Text spacing 
+Passed
+
+#### 1.4.13 Content on hover or focus
+Not present
+
+#### 2.1.1 Keyboard
+Passed
+
+#### 2.1.2 No keyboard trap
+Passed
+
+#### 2.1.4 Character keyboard shortcuts
+Not present
+
+#### 2.2.1 Timing adjustable
+Not present
+
+#### Pause, stop, hide
+Not present
+
+#### Three flashes or below threshold
+Not present
+
+#### 2.4.1 Bypass blocks
+Passed
+
+#### 2.4.2 Page titled
+Passed
+
+#### 2.4.3 Focus order 
+Passed
+
+#### 2.4.4 Link purpose (In context)
+Passed
+
+#### 2.4.5 Multiple ways
+Not present
+
+#### 2.4.6 Headings and labels
+Passed. It is worth noting that the only headings on the page are in the footer. 
+
+#### 2.4.7 Focus visible
+Passed 
+
+#### 2.5.1 Pointer gestures
+Not present
+
+#### 2.5.2 Pointer cancellation
+Not present
+
+#### 2.5.3 Label in name
+Not present
+
+#### 2.5.4 Motion actuation
+Not present
+
+#### 3.1.1 Language of page 
+Passed
+
+#### 3.1.2 Language of parts
+Not present
