@@ -8,7 +8,7 @@ Based on this evaluation, the page does not meet WCAG 2.1, Conformance Level AA.
 
 ## 2. Background about evaluation
 
-Conformance evaluation of web accessibility requires a combination of [semi-automated evaluation tools](https://www.w3.org/WAI/ER/tools/) and manual evaluation by an experienced reviewer. The evaluation results in this report are based on evaluation conducted on the following date(s): 24 June 2020. The page may have changed since that time.
+Conformance evaluation of web accessibility requires a combination of [semi-automated evaluation tools](https://www.w3.org/WAI/ER/tools/) and manual evaluation by an experienced reviewer. The evaluation results in this report are based on evaluation conducted on 24 June 2020. The page may have changed since that time.
 
 ## 3. Scope of the review 
 
@@ -25,7 +25,7 @@ The review was conducted by Gwyn Jones, Lead Frontend Developer, using the [WCAG
 The page was reviewed against all 50 WCAG 2.1 A and AA Success Criteria:
 
 * 19 Passed
-* 7 Failed
+* 7 Failed (4 at Level A, 3 at Level AA)
 * 0 Cannot tell
 * 24 Not present
 * 0 Not checked
