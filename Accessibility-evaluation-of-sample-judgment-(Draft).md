@@ -1,6 +1,8 @@
 ## 1. Summary
 
-This report has been prepared in support of the sprint task to [review judgment HTM and formatting](https://trello.com/c/BAcpOfm8). It describes the conformance of a sample judgment with [W3C’s Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/). The review process is described in Section 5 below and is based on evaluation described in [Accessibility Evaluation Resources](https://www.w3.org/WAI/eval/).
+This report has been prepared in support of the sprint task to [review judgment HTM and formatting](https://trello.com/c/BAcpOfm8). It describes the conformance of a sample judgment with [W3C’s Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/).
+
+The review process is described in Section 5 below and is based on evaluation described in [Accessibility Evaluation Resources](https://www.w3.org/WAI/eval/).
 
 Based on this evaluation, the page does not meet WCAG 2.1, Conformance Level AA. Detailed review results are available in Section 6 below. Resources for follow-up study are listed in Section 7 below. Feedback on this evaluation is welcome.
 
@@ -10,7 +12,7 @@ Conformance evaluation of web accessibility requires a combination of [semi-auto
 
 ## 3. Scope of the review 
 
-A single sample judgment was included in this review: [Advanced Bionics AG &; Anor. v Med-El Elektromedizinische Gerate GMBH](https://caselaw.nationalarchives.gov.uk/ewhc/pat/2022/1345)
+A single sample judgment was included in this review: [Advanced Bionics AG &; Anor. v Med-El Elektromedizinische Gerate GMBH](https://caselaw.nationalarchives.gov.uk/ewhc/pat/2022/1345). This judgment was provided by the Editorial Team as representing one of the more structurally complex examples. 
 
 This is a basic evaluation against the 50 WCAG 2.1 AA Success Criteria using a single web browser (Safari 14.0.3) and VoiceOver. A fuller evaluation against the web browsers and assistive technologies specified in the service manual is necessary.
 
@@ -38,7 +40,7 @@ W3C [describe the intent of 1.1.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/te
 
 **This Success Criterion was failed because 38 of the images included in the page do not have a text alternative.**
 
-Those images that do not have a text alternative are informative (rather than decorative) and there are many instances where the image is required to understand related text. For example:
+Those images that do not have a text alternative are informative (rather than decorative) and there are many instances where the image might be required to understand related text. For example:
 
 > "The diagram below shows these cylinder magnets in the housing and the different axis of rotation." 
 
@@ -78,7 +80,7 @@ W3C [describe the intent of 1.3.1 as](https://www.w3.org/TR/UNDERSTANDING-WCAG20
 
 > The intent of this Success Criterion is to enable a user agent to provide an alternative presentation of content while preserving the reading order needed to understand the meaning. It is important that it be possible to programmatically determine at least one sequence of the content that makes sense. Content that does not meet this Success Criterion may confuse or disorient users when assistive technology reads the content in the wrong order, or when alternate style sheets or other formatting changes are applied.
 
-**This success criterion was failed because a HTML table is used for layout in the judgment header but the content does not make sense when linearised (https://www.w3.org/WAI/WCAG21/Techniques/failures/F49)**
+**This success criterion was failed because a HTML table is used for layout in the judgment header but the content does not make sense when linearised because the order of items is switched (https://www.w3.org/WAI/WCAG21/Techniques/failures/F49)**
 
 #### 1.3.3 Sensory Characteristics
 Passed
@@ -117,6 +119,8 @@ W3C [describe the intent of 1.4.5](https://www.w3.org/WAI/WCAG21/Understanding/i
 W3C [describe the intent of 1.4.10](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html) as
 
 > The intent of this Success Criterion is to support people with low vision who need to enlarge text and read it in a single column. When the browser zoom is used to scale content to 400%, it reflows - i.e., it is presented in one column so that scrolling in more than one direction is not necessary. For people with low vision, enlarged text with reflow enables reading. It is critical. Enlargement enables perception of characters. Reflow enables tracking. Tracking is following along lines of text, including getting from the end of one line to the beginning of the next line.
+
+**This Success Criterion was failed because scrolling in multiple directions is necessary**
 
 #### 1.4.11 Non-text contrast
 
@@ -166,7 +170,7 @@ Passed
 Not present
 
 #### 2.4.6 Headings and labels
-Passed. It is worth noting that the only headings on the page are in the footer. 
+Passed. It is worth noting that the only headings on the page are in the footer. Other than these headings there is no heading structure to the page. 
 
 #### 2.4.7 Focus visible
 Passed 
