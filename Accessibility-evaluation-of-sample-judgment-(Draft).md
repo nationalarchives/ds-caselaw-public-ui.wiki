@@ -14,7 +14,7 @@ Conformance evaluation of web accessibility requires a combination of [semi-auto
 
 A single sample judgment was included in this review: [Advanced Bionics AG &; Anor. v Med-El Elektromedizinische Gerate GMBH](https://caselaw.nationalarchives.gov.uk/ewhc/pat/2022/1345). This judgment was provided by the Editorial Team as representing one of the more structurally complex examples. 
 
-This is a basic evaluation against the 50 WCAG 2.1 AA Success Criteria using a single web browser (Safari 14.0.3) and VoiceOver. A fuller evaluation against the web browsers and assistive technologies specified in the service manual is necessary.
+This is a basic evaluation against the 50 WCAG 2.1 AA Success Criteria using a single web browser (Safari 14.0.3) and VoiceOver. A fuller evaluation against the web browsers and assistive technologies specified in the Service Manual is necessary.
 
 ## 4. Reviewer
 
