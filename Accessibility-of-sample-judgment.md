@@ -1,6 +1,6 @@
 ## 1. Summary
 
-This report has been prepared in support of the sprint task to [review judgment HTM and formatting](https://trello.com/c/BAcpOfm8). It describes the conformance of a sample judgment with [W3C’s Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/).
+This report has been prepared in support of the sprint task to [review Judgment HTML and formatting](https://trello.com/c/BAcpOfm8). It describes the conformance of a sample judgment with [W3C’s Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/).
 
 The review process is described in Section 5 below and is based on evaluation described in [Accessibility Evaluation Resources](https://www.w3.org/WAI/eval/).
 
