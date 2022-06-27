@@ -44,8 +44,6 @@ Those images that do not have a text alternative are informative (rather than de
 
 > "The diagram below shows these cylinder magnets in the housing and the different axis of rotation." 
 
-> "All such magnets are fitted into their respective headpiece in the same orientation illustrated in the [below] diagrams, and the magnetic dipole of the external magnet is orientated diametrically."
-
 #### 1.2.1: Audio-only and Video-only (Prerecorded)	
 Not present
 
