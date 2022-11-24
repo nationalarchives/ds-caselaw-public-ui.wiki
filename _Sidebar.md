@@ -1,6 +1,6 @@
 # Design and Research Documentation
 
-* [Search feature design](#)
-* Explainer pages design
+### * [Search feature design](#)
+### * Explainer pages design
 
 
