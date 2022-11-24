@@ -1,4 +1,4 @@
-### Welcome to the Find Case Law Service documentation wiki!
+*** Welcome to the Find Case Law Service documentation wiki!
 
 This is where you will find our evidence-based design, user-research behaviour and feedback documentation. 
 
@@ -10,9 +10,9 @@ As the Find Case Law product develops and matures, our aim is to iteratively cap
 ### Table of contents
 
 
-|one|two|three|
+|one|
 |---+---+-----|
-|four|five|six|
+|four|
 
 This is where you will find our design and user-research for the Find Caselaw Service.
 
