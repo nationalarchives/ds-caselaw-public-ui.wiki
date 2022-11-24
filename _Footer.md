@@ -1,1 +1,1 @@
-Back to Documentation contents page
+[Back to Documentation contents page](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki)
