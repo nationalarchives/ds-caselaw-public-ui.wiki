@@ -11,8 +11,8 @@ As the Find Case Law product develops and matures, our aim is to iteratively cap
 
 
 |one|
-|---+---+-----|
-|four|
+|---|
+|two|
 
 This is where you will find our design and user-research for the Find Caselaw Service.
 
