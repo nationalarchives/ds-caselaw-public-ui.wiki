@@ -8,9 +8,9 @@ As the Find Case Law product develops and matures, our aim is to iteratively cap
 
 ### Table of contents – design feature
 
-[1. Basic search](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
-[2. Structured search](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
-[3. Browse](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
+1. [ Basic search](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
+1. [ Structured search](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
+1. [ Browse](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
 
 ***
 
