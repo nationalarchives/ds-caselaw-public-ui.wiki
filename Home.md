@@ -17,19 +17,19 @@ This contents list will help you navigate around our documentation. You can alwa
 
 ### User research documentation
 
-This is where we will list our generic user research for the service.
+This is where we will list our user research documentation contents.
 
 ***
 
 ### Design documentation
 
-This is where we will list our design documentation.
+This is where we will list our design documentation contents.
 
 ***
 
 ### Technical documentation
 
-This is where we will list our technical documentation.
+This is where we will list our technical documentation contents.
 
 ***
 
