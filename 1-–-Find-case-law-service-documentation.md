@@ -10,7 +10,7 @@ As the **Find case law** service develops and matures, our aim is to iteratively
 
 This contents list will help you navigate around our documentation. You can always come back to this page by selecting the link in the footer of any page.
 1. [ User research documents ](#)
-2. [ Design iteractions](#)
+2. [ Design iterations](#)
 3. [ Technical documentation](#)
 
 ***
