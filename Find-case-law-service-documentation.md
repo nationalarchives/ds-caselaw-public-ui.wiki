@@ -12,6 +12,7 @@ This contents list will help you navigate around our documentation. You can alwa
 *  [User research documentation](#User-research)
 *  [Design iterations](#)
 *  [Technical documentation](#Technical-documentation)
+*  [Accessibility documentation](#Accessibility-documentation)
 
 ***
 
@@ -30,6 +31,14 @@ This is where we will list our design documentation contents.
 ### Technical documentation
 
 This is where we will list our technical documentation contents.
+
+***
+
+### Accessibility documentation
+
+This is where we will list our technical documentation contents.
+
+*  [Accessibility for sample judgment text – June 2022]
 
 ***
 
