@@ -9,7 +9,7 @@ As the **Find case law** service develops and matures, our aim is to iteratively
 ## Main list of contents
 
 This contents list will help you navigate around our documentation. You can always come back to this page by selecting the link in the footer of any page.
-*  [ User research documentation ](#)
+*  [ User research documentation ](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/2--%E2%80%93-User-research-documentation)
 *  [ Design iterations](#)
 *  [ Technical documentation](#)
 
