@@ -1,1 +1,1 @@
-This is a test to see if we can add a sidebar to group content by area.
+# Accessibility documentation
