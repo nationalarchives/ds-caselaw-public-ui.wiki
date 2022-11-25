@@ -6,10 +6,10 @@ As the **Find case law** service develops and matures, our aim is to iteratively
 
 ***
 
-### Table of contents – design feature
+### Main table of contents
 
 1. [ Basic search](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
-1. [ Structured search](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
-1. [ Browse](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
+2. [ Structured search](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
+3. [ Browse](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Search-feature)
 
 ***
