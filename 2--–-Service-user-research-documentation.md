@@ -1,1 +1,0 @@
-This is where the Find case law user research documentation contents list will appear.
