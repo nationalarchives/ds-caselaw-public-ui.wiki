@@ -1,1 +1,1 @@
-[Back to Documentation list of contents page](://github.com/nationalarchives/ds-caselaw-public-ui/wiki/Find-case-law-service-documentation)
+[Back to the Documentation list of contents](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki)
