@@ -15,3 +15,23 @@ This contents list will help you navigate around our documentation. You can alwa
 
 ***
 
+
+***
+
+### User research list of contents
+
+This contents list is where we will list our generic user research for the service.
+
+***
+
+### Design documentation list of contents
+
+This contents list is where we will list our design documentation.
+
+***
+
+### Technical documentation list of contents
+
+This contents list is where we will list our design list of contents.
+
+***
