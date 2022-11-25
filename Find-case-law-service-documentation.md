@@ -36,8 +36,6 @@ This is where we will list our technical documentation contents.
 
 ### Accessibility documentation
 
-This is where we will list our technical documentation contents.
-
 *  [Accessibility report for a sample judgment text – July 2022](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/%E2%80%93-Accessibility-of-sample-judgment)
 
 ***
