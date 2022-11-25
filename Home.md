@@ -15,9 +15,6 @@ This contents list will help you navigate around our documentation. You can alwa
 
 ***
 
-
-***
-
 ### User research list of contents
 
 This contents list is where we will list our generic user research for the service.
