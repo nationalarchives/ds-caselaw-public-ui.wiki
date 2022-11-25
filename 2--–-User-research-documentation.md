@@ -1,1 +1,0 @@
-This is where the User research documentation contents list will appear.
